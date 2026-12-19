@@ -1,0 +1,12 @@
+{
+  "addons": {
+    "image-as-png@p43g": {
+      "updates": [
+        {
+          "version": "1.0.0",
+          "update_link": "https://p43g-1.github.io/image-as-png/image-as-png-1.0.0.xpi"
+        }
+      ]
+    }
+  }
+}
